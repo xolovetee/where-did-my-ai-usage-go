@@ -5,7 +5,7 @@ description: Shows which Claude Code chats and scheduled routines used the most 
 
 # Where Did My AI Usage Go?
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=where-did-my-ai-usage-go).
 
 When you hit a limit, it's usually two or three chats doing most of it. This finds them.
 
